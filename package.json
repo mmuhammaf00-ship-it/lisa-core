@@ -1,0 +1,51 @@
+{
+  "name": "lisa-core",
+  "version": "1.1.0",
+  "description": "Open-source multi-model AI routing engine, Obsidian-compatible memory vault, natural-language skill scheduler, and specialist agent teams for LISA.",
+  "type": "module",
+  "main": "src/index.mjs",
+  "exports": {
+    ".": "./src/index.mjs",
+    "./router": "./src/brain/router.mjs",
+    "./brain": "./src/brain/brain.mjs",
+    "./teams": "./src/brain/teams.mjs",
+    "./intents": "./src/brain/intents.mjs",
+    "./vault": "./src/memory/vault.mjs",
+    "./skills": "./src/memory/skills.mjs"
+  },
+  "bin": {
+    "lisa-core": "./bin/lisa-core.mjs"
+  },
+  "scripts": {
+    "test": "node --test \"test/*.test.mjs\"",
+    "cli": "node bin/lisa-core.mjs"
+  },
+  "keywords": [
+    "ai",
+    "llm",
+    "multi-model",
+    "router",
+    "ollama",
+    "claude",
+    "gemini",
+    "openai",
+    "agents",
+    "memory-vault",
+    "obsidian",
+    "arabic-ai"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mmuhammaf00-ship-it/lisa-core.git"
+  },
+  "homepage": "https://github.com/mmuhammaf00-ship-it/lisa-core#readme",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.13.0",
+    "@google/genai": "^3.6.1",
+    "openai": "^7.63.0"
+  }
+}
