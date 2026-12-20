@@ -1,6 +1,7 @@
 {
   "name": "lisa-core",
-  "version": "1.1.0",
+  "version": "1.2.0",
+  "author": "Mohammed Al-Amin Alabassy <mohammed.alamin.alabassy@gmail.com>",
   "description": "Open-source multi-model AI routing engine, Obsidian-compatible memory vault, natural-language skill scheduler, and specialist agent teams for LISA.",
   "type": "module",
   "main": "src/index.mjs",
